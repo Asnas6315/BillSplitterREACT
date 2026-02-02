@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #6a6ff5, #845ec2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.card {
+  background: #ffffff;
+  width: 380px;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* Title */
+.title {
+  text-align: center;
+  margin-bottom: 22px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Inputs */
+.input-group {
+  margin-bottom: 16px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #dcdcdc;
+  font-size: 14px;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #6a6ff5;
+  box-shadow: 0 0 0 2px rgba(106, 111, 245, 0.2);
+}
+
+/* Buttons */
+.button-group {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.calculate-btn {
+  background: linear-gradient(135deg, #6a6ff5, #845ec2);
+  color: white;
+  border: none;
+  padding: 13px;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.calculate-btn:hover {
+  opacity: 0.95;
+}
+
+.reset-btn {
+  background: transparent;
+  border: 2px solid #6a6ff5;
+  color: #6a6ff5;
+  padding: 11px;
+  border-radius: 12px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Result */
+.result {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px dashed #ddd;
+  text-align: center;
+}
+
+.result p {
+  margin: 6px 0;
+  font-size: 14px;
+  color: #2e7d32;
+}
+
+.result strong {
+  font-size: 16px;
+}
+
+.per-person {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #1b5e20;
+}
